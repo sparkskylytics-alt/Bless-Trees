@@ -1,4 +1,4 @@
-import {SITE_URL} from './sitemap'
+import {SITE_URL} from './site'
 
 export default function robots(){
   return {rules:{userAgent:'*',allow:'/'},sitemap:`${SITE_URL}/sitemap.xml`,host:SITE_URL}

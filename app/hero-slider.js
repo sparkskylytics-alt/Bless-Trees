@@ -2,9 +2,9 @@
 import {useEffect,useRef,useState} from 'react'
 
 const slides=[
-  ['/golden-background.png','Golden Temple wooden replica at sunrise'],
-  ['/ram-mandir-hero.png','Shri Ram Mandir Ayodhya wooden replica','fit'],
-  ['/tijara-hero.png','Tijara Ji Jain Temple at sunset'],
+  ['/golden-background.webp','Golden Temple wooden replica at sunrise'],
+  ['/ram-mandir-hero.webp','Shri Ram Mandir Ayodhya wooden replica','fit'],
+  ['/tijara-hero.webp','Tijara Ji Jain Temple at sunset'],
 ]
 
 // Background slideshow for the home hero: auto-advances, supports dots, arrows and swipe.
