@@ -34,7 +34,7 @@ export default async function Detail({params}){
     <SiteHeader active="products"/>
     <main className="form-page">
       <nav className="crumbs" aria-label="Breadcrumb"><Link href="/">Home</Link> / <Link href={categoryPath}>{category}</Link> / {name}</nav>
-      <div className="showcase" style={{padding:0,margin:0,maxWidth:'none'}}>
+      <div className="showcase product-detail" style={{padding:0,margin:0,maxWidth:'none'}}>
         <div>
           <div className="show-img"><Image src={img} alt={name} width={900} height={900} sizes="(max-width: 800px) 100vw, 420px" preload/></div>
           {extra.length>0&&<div className="show-gallery">{extra.map((src,i)=><a key={src} href={src} target="_blank" rel="noopener"><Image src={src} alt={`${name} – view ${i+2}`} width={300} height={300} sizes="150px"/></a>)}</div>}
