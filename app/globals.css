@@ -579,3 +579,10 @@ button.button.small{cursor:pointer;border:0;font:inherit}
 /* Product page: show the whole photo at its own shape, never cropped */
 .showcase.product-detail .show-img{height:auto!important;overflow:visible!important}
 .showcase.product-detail .show-img img{display:block;width:100%!important;height:auto!important;max-height:75vh;object-fit:contain!important;object-position:center!important;transform:none!important}
+/* Larger, square photo boxes so products read bigger */
+:is(#products,#discover,main) .product:nth-child(n) .product-img.product-img{height:auto!important;aspect-ratio:1/1!important}
+#categories .category .cat-art{height:auto!important;aspect-ratio:1/1!important}
+/* Photos cut out on white */
+:is(#products,#discover,main) .product.cut .product-img,#categories .category.cut .cat-art{background:#fff!important}
+:is(#products,#discover,main) .product.cut .product-img img.prod-photo{padding:4px!important}
+#categories .category.cut .cat-art img.cat-photo{padding:6px!important;filter:none!important}
