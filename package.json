@@ -1,1 +1,16 @@
-{"scripts":{"dev":"next dev","build":"next build","start":"next start"},"dependencies":{"@next/third-parties":"latest","next":"latest","react":"latest","react-dom":"latest"},"devDependencies":{}}
+{
+  "scripts": {
+    "predev": "node scripts/make-thumbs.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/make-thumbs.mjs",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@next/third-parties": "latest",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {}
+}

@@ -1,4 +1,9 @@
 export default {
+  // keep resized product photos cached for a month
+  images:{minimumCacheTTL:2678400},
+  async headers(){
+    return [{source:'/thumbs/:path*',headers:[{key:'Cache-Control',value:'public, max-age=86400, stale-while-revalidate=604800'}]}]
+  },
   // old filter URLs now point to the dedicated category pages
   async redirects(){
     const moved=[

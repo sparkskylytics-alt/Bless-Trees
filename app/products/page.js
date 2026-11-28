@@ -18,7 +18,7 @@ export default function Products(){
       </nav>
       <h2 className="sr-only">All creations</h2>
       <div className="product-grid">
-        {products.map(p=><ProductCard key={p[0]} p={p}/>)}
+        {products.map((p,i)=><ProductCard key={p[0]} p={p} eager={i<4}/>)}
       </div>
     </main>
     <SiteFooter/>

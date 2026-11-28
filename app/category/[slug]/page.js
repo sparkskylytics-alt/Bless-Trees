@@ -39,7 +39,7 @@ export default async function Category({params}){
         {categories.map(c=><Link key={c[0]} className={c[0]===name?'chip on':'chip'} href={'/category/'+slugify(c[0])}>{c[0]}</Link>)}
       </nav>
       <h2 className="sr-only">{name} collection</h2>
-      <div className="product-grid">{items.map(p=><ProductCard key={p[0]} p={p} eyebrow={false}/>)}</div>
+      <div className="product-grid">{items.map((p,i)=><ProductCard key={p[0]} p={p} eyebrow={false} eager={i<4}/>)}</div>
     </main>
     <SiteFooter/>
   </>

@@ -3,6 +3,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import {SiteHeader,SiteFooter} from '../../site-chrome'
 import ProductCard from '../../product-card'
+import {thumb} from '../../thumb'
 import JsonLd,{breadcrumbs} from '../../json-ld'
 import {products,slugify} from '../../products-data'
 
@@ -37,7 +38,7 @@ export default async function Detail({params}){
       <div className="showcase product-detail" style={{padding:0,margin:0,maxWidth:'none'}}>
         <div>
           <div className="show-img"><Image src={img} alt={name} width={900} height={900} sizes="(max-width: 800px) 100vw, 420px" preload/></div>
-          {extra.length>0&&<div className="show-gallery">{extra.map((src,i)=><a key={src} href={src} target="_blank" rel="noopener"><Image src={src} alt={`${name} – view ${i+2}`} width={300} height={300} sizes="150px"/></a>)}</div>}
+          {extra.length>0&&<div className="show-gallery">{extra.map((src,i)=><a key={src} href={src} target="_blank" rel="noopener"><img src={thumb(src)} alt={`${name} – view ${i+2}`} width={300} height={300} loading="lazy" decoding="async"/></a>)}</div>}
         </div>
         <div className="show-copy">
           <p className="kicker">{category}</p>
