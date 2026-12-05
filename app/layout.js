@@ -1,5 +1,6 @@
 import './globals.css';
 import HeroEnhancer from './hero-enhancer';
+import TiltEnhancer from './tilt-enhancer';
 import { SITE_URL, SITE_NAME } from './site';
 import JsonLd from './json-ld';
 import { address, phones, emails, socialLinks } from './contact-info';
@@ -100,6 +101,7 @@ export default function RootLayout({ children }) {
       <body>
         <JsonLd data={business} />
         <HeroEnhancer />
+        <TiltEnhancer />
         {children}
       </body>
     </html>
